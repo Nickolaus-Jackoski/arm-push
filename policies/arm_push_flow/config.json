@@ -1,0 +1,16 @@
+{
+ "kind": "flow",
+ "input": 576,
+ "chunk": 8,
+ "z_dim": 16,
+ "d_model": 128,
+ "flow_steps": 4,
+ "v_out": [
+  0.45,
+  0.0
+ ],
+ "val_mae": 0.031034020707011223,
+ "samples": 55000,
+ "episodes": 275,
+ "data": "/home/nick/h12-proximity-skin/data/arm_push_single"
+}
